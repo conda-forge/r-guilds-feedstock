@@ -3,7 +3,7 @@
 
 package:
   name: r-guilds
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b9de0a28dd92fdf237df7e94bd9249aecee4c900191f695d6a1136f7b1848f58
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
